@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/robofriends/static/css/main.31a9ea9b.css",
+    "main.js": "/robofriends/static/js/main.a12a6b29.js",
+    "static/js/453.60dedb27.chunk.js": "/robofriends/static/js/453.60dedb27.chunk.js",
+    "index.html": "/robofriends/index.html",
+    "main.31a9ea9b.css.map": "/robofriends/static/css/main.31a9ea9b.css.map",
+    "main.a12a6b29.js.map": "/robofriends/static/js/main.a12a6b29.js.map",
+    "453.60dedb27.chunk.js.map": "/robofriends/static/js/453.60dedb27.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31a9ea9b.css",
+    "static/js/main.a12a6b29.js"
+  ]
+}
